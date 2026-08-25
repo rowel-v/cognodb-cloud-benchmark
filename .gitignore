@@ -1,0 +1,10 @@
+# Secrets
+.env
+
+# Maven compiled output
+target/
+
+# Eclipse IDE files
+.settings/
+.project
+.classpath
